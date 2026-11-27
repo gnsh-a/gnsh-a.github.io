@@ -1,0 +1,6 @@
+Configuration file: /srv/jekyll/_config.yml
+Configuration file: /srv/jekyll/.ci_override.yml
+            Source: /srv/jekyll
+       Destination: /srv/jekyll/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating... 
